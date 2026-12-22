@@ -1,0 +1,4 @@
+venv/
+.env
+__pycach__/
+.DS_Store
